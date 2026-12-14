@@ -1,0 +1,2026 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>I&A Snow Studio — Winter Wonderland Christmas Celebration 2026</title>
+  <style>
+    /* ==========================================================================
+       OFFLINE-READY SELF-CONTAINED STYLES (NO EXTERNAL FONTS OR LIBRARIES)
+       Optimized for Chromebook Chrome (1366x768 & 1920x1080 touch/trackpad)
+       ========================================================================== */
+    :root {
+      --bg-deep: #071324;
+      --bg-mid: #0e223d;
+      --panel-bg: rgba(16, 35, 62, 0.86);
+      --panel-border: rgba(165, 216, 255, 0.22);
+      --text-main: #f4f9ff;
+      --text-muted: #b7cde6;
+      --accent-ice: #7dd3fc;
+      --accent-gold: #fbbf24;
+      --accent-emerald: #10b981;
+      --accent-crimson: #f43f5e;
+      --radius-lg: 18px;
+      --radius-md: 12px;
+      --shadow-soft: 0 18px 42px rgba(0, 0, 0, 0.45);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Ubuntu, Cantarell, sans-serif;
+      background: radial-gradient(circle at 50% 0%, #163661 0%, var(--bg-mid) 45%, var(--bg-deep) 100%);
+      color: var(--text-main);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      overflow-x: hidden;
+      line-height: 1.45;
+    }
+
+    /* Decorative subtle animated snow backdrop for the UI */
+    .bg-snow {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      background-image:
+        radial-gradient(2px 2px at 40px 60px, rgba(255,255,255,0.45), transparent),
+        radial-gradient(2.5px 2.5px at 140px 190px, rgba(255,255,255,0.35), transparent),
+        radial-gradient(1.5px 1.5px at 260px 90px, rgba(255,255,255,0.5), transparent),
+        radial-gradient(2px 2px at 340px 240px, rgba(255,255,255,0.3), transparent);
+      background-size: 400px 300px;
+      animation: drift 24s linear infinite;
+    }
+
+    @keyframes drift {
+      from { background-position: 0 0; }
+      to { background-position: 400px 600px; }
+    }
+
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.95; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(0.86); }
+    }
+
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+    }
+
+    /* Festive Holiday Light Garland across Top */
+    .garland-bar {
+      position: relative;
+      z-index: 3;
+      width: 100%;
+      height: 34px;
+      overflow: hidden;
+      pointer-events: none;
+      background: linear-gradient(180deg, rgba(4, 12, 26, 0.95) 0%, rgba(7, 19, 36, 0) 100%);
+    }
+
+    .garland-bar svg {
+      width: 100%;
+      height: 34px;
+      display: block;
+    }
+
+    .bulb-glow-1 { animation: twinkle 2.2s ease-in-out infinite; transform-origin: center; }
+    .bulb-glow-2 { animation: twinkle 2.7s ease-in-out infinite 0.6s; transform-origin: center; }
+    .bulb-glow-3 { animation: twinkle 2.4s ease-in-out infinite 1.2s; transform-origin: center; }
+
+    /* Illustrated Winter Wonderland Bottom Horizon Backdrop */
+    .wonderland-horizon {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 190px;
+      pointer-events: none;
+      z-index: 1;
+      opacity: 0.72;
+    }
+
+    .wonderland-horizon svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    /* Header */
+    header {
+      position: relative;
+      z-index: 2;
+      padding: 12px 24px 16px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background: linear-gradient(180deg, rgba(7, 19, 36, 0.85), rgba(12, 31, 58, 0.75));
+      border-bottom: 1px solid rgba(251, 191, 36, 0.28);
+      backdrop-filter: blur(10px);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .brand-badge {
+      width: 50px;
+      height: 50px;
+      border-radius: 15px;
+      background: linear-gradient(135deg, #38bdf8 0%, #1d4ed8 55%, #0f172a 100%);
+      display: grid;
+      place-items: center;
+      box-shadow: 0 6px 20px rgba(56, 189, 248, 0.4), 0 0 0 2px rgba(251, 191, 36, 0.45);
+      flex-shrink: 0;
+    }
+
+    .brand-text h1 {
+      font-size: 1.48rem;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+      background: linear-gradient(90deg, #ffffff 0%, #e0f2fe 55%, #fde68a 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .brand-text p {
+      font-size: 0.86rem;
+      color: #fde68a;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .brand-badge {
+      width: 46px;
+      height: 46px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, #38bdf8, #1d4ed8);
+      display: grid;
+      place-items: center;
+      box-shadow: 0 6px 16px rgba(56, 189, 248, 0.35);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      flex-shrink: 0;
+    }
+
+    .brand-text h1 {
+      font-size: 1.35rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: #ffffff;
+    }
+
+    .brand-text p {
+      font-size: 0.85rem;
+      color: var(--accent-ice);
+      font-weight: 500;
+    }
+
+    .privacy-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: rgba(16, 185, 129, 0.14);
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      color: #a7f3d0;
+      font-size: 0.82rem;
+      font-weight: 600;
+    }
+
+    /* Main Workspace */
+    main {
+      position: relative;
+      z-index: 2;
+      flex: 1;
+      width: 100%;
+      max-width: 1380px;
+      margin: 0 auto;
+      padding: 20px;
+      display: grid;
+      grid-template-columns: 350px 1fr;
+      gap: 22px;
+      align-items: start;
+    }
+
+    @media (max-width: 960px) {
+      main {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .card {
+      background: var(--panel-bg);
+      border: 1px solid var(--panel-border);
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      box-shadow: var(--shadow-soft);
+      backdrop-filter: blur(12px);
+    }
+
+    .section-title {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent-ice);
+      font-weight: 700;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .control-group {
+      margin-bottom: 20px;
+    }
+
+    .control-group:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Mode Selector Buttons */
+    .mode-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .mode-btn {
+      appearance: none;
+      background: rgba(255, 255, 255, 0.06);
+      border: 2px solid rgba(255, 255, 255, 0.14);
+      border-radius: var(--radius-md);
+      color: var(--text-main);
+      padding: 12px 10px;
+      cursor: pointer;
+      text-align: center;
+      transition: all 0.18s ease;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .mode-btn:hover {
+      background: rgba(255, 255, 255, 0.12);
+    }
+
+    .mode-btn.active {
+      background: rgba(56, 189, 248, 0.2);
+      border-color: var(--accent-ice);
+      box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.18);
+    }
+
+    .mode-btn strong {
+      font-size: 0.95rem;
+      display: block;
+    }
+
+    .mode-btn span {
+      font-size: 0.76rem;
+      color: var(--text-muted);
+    }
+
+    /* Frame Theme Swatches */
+    .theme-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .theme-btn {
+      appearance: none;
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 12px;
+      border-radius: var(--radius-md);
+      background: rgba(255, 255, 255, 0.05);
+      border: 2px solid rgba(255, 255, 255, 0.12);
+      color: var(--text-main);
+      cursor: pointer;
+      font-size: 0.9rem;
+      font-weight: 600;
+      transition: all 0.16s ease;
+      text-align: left;
+    }
+
+    .theme-btn:hover {
+      background: rgba(255, 255, 255, 0.1);
+    }
+
+    .theme-btn.active {
+      border-color: var(--accent-gold);
+      background: rgba(251, 191, 36, 0.14);
+    }
+
+    .swatch-pair {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .swatch-dot {
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      border: 1.5px solid rgba(255, 255, 255, 0.75);
+    }
+
+    /* Select & Inputs */
+    select.cam-select {
+      width: 100%;
+      padding: 11px 12px;
+      border-radius: var(--radius-md);
+      background: #0b1b33;
+      color: var(--text-main);
+      border: 1.5px solid rgba(125, 211, 252, 0.35);
+      font-size: 0.9rem;
+      cursor: pointer;
+    }
+
+    .toggle-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 12px;
+      border-radius: var(--radius-md);
+      background: rgba(255, 255, 255, 0.05);
+      font-size: 0.88rem;
+      cursor: pointer;
+    }
+
+    .toggle-row input {
+      width: 18px;
+      height: 18px;
+      accent-color: var(--accent-ice);
+      cursor: pointer;
+    }
+
+    /* Action Buttons */
+    .btn {
+      appearance: none;
+      border: none;
+      border-radius: var(--radius-md);
+      padding: 13px 18px;
+      font-size: 0.96rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      transition: transform 0.12s ease, filter 0.15s ease, box-shadow 0.15s ease;
+      text-decoration: none;
+      min-height: 48px;
+    }
+
+    .btn:active:not(:disabled) {
+      transform: scale(0.98);
+    }
+
+    .btn:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #38bdf8, #2563eb);
+      color: #ffffff;
+      box-shadow: 0 8px 20px rgba(37, 99, 235, 0.38);
+    }
+
+    .btn-primary:hover:not(:disabled) {
+      filter: brightness(1.08);
+    }
+
+    .btn-capture {
+      background: linear-gradient(135deg, #f59e0b, #d97706);
+      color: #ffffff;
+      font-size: 1.08rem;
+      padding: 15px 26px;
+      box-shadow: 0 10px 24px rgba(217, 119, 6, 0.42);
+    }
+
+    .btn-capture:hover:not(:disabled) {
+      filter: brightness(1.08);
+    }
+
+    .btn-success {
+      background: linear-gradient(135deg, #10b981, #059669);
+      color: #ffffff;
+      box-shadow: 0 8px 20px rgba(5, 150, 105, 0.35);
+    }
+
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.11);
+      color: var(--text-main);
+      border: 1.5px solid rgba(255, 255, 255, 0.22);
+    }
+
+    .btn-secondary:hover:not(:disabled) {
+      background: rgba(255, 255, 255, 0.18);
+    }
+
+    .btn-full {
+      width: 100%;
+    }
+
+    /* Stage Area */
+    .stage-card {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      min-height: 560px;
+    }
+
+    .viewport-box {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      max-height: 62vh;
+      background: #040b16;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      border: 2px solid rgba(125, 211, 252, 0.28);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    video#liveVideo {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: none;
+    }
+
+    video#liveVideo.mirrored {
+      transform: scaleX(-1);
+    }
+
+    /* Idle / Permission Prompt Overlay inside Viewport */
+    .idle-screen {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      padding: 28px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      background:
+        radial-gradient(circle at 50% 25%, rgba(56, 189, 248, 0.22) 0%, rgba(13, 38, 72, 0.65) 55%, rgba(4, 11, 22, 0.94) 100%);
+      overflow: hidden;
+    }
+
+    .idle-screen-decor {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      opacity: 0.42;
+    }
+
+    .idle-content {
+      position: relative;
+      z-index: 2;
+      max-width: 540px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 13px;
+    }
+
+    .festive-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 5px 14px;
+      border-radius: 999px;
+      background: rgba(251, 191, 36, 0.16);
+      border: 1px solid rgba(251, 191, 36, 0.45);
+      color: #fde68a;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    .idle-icon {
+      width: 74px;
+      height: 74px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 30% 30%, rgba(125, 211, 252, 0.32), rgba(29, 78, 216, 0.22));
+      border: 2px solid rgba(251, 191, 36, 0.55);
+      box-shadow: 0 0 28px rgba(56, 189, 248, 0.35);
+      display: grid;
+      place-items: center;
+      color: #ffffff;
+      animation: floatSlow 3.6s ease-in-out infinite;
+    }
+
+    .idle-screen h2 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.65rem;
+      font-weight: 700;
+      color: #ffffff;
+      text-shadow: 0 4px 18px rgba(0, 0, 0, 0.55);
+    }
+
+    .idle-screen p {
+      color: #dbeafe;
+      font-size: 0.95rem;
+      max-width: 470px;
+    }
+
+    .idle-quote-chip {
+      font-family: Georgia, "Times New Roman", serif;
+      font-style: italic;
+      font-size: 0.84rem;
+      color: #fde68a;
+      opacity: 0.92;
+      margin-top: 4px;
+    }
+
+    .idle-icon {
+      width: 68px;
+      height: 68px;
+      border-radius: 50%;
+      background: rgba(56, 189, 248, 0.15);
+      border: 1.5px solid rgba(56, 189, 248, 0.4);
+      display: grid;
+      place-items: center;
+      color: var(--accent-ice);
+    }
+
+    .idle-screen h2 {
+      font-size: 1.35rem;
+      color: #ffffff;
+    }
+
+    .idle-screen p {
+      color: var(--text-muted);
+      font-size: 0.94rem;
+    }
+
+    .idle-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin-top: 6px;
+    }
+
+    /* Countdown & Flash Overlays */
+    .countdown-overlay {
+      position: absolute;
+      inset: 0;
+      background: rgba(4, 11, 22, 0.42);
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      z-index: 10;
+      pointer-events: none;
+    }
+
+    .countdown-number {
+      font-size: clamp(5rem, 14vw, 8.5rem);
+      font-weight: 900;
+      color: #ffffff;
+      text-shadow: 0 8px 32px rgba(0, 0, 0, 0.75), 0 0 28px rgba(125, 211, 252, 0.8);
+      line-height: 1;
+      animation: pulsePop 0.9s ease-out infinite;
+    }
+
+    .countdown-label {
+      margin-top: 10px;
+      padding: 6px 16px;
+      border-radius: 999px;
+      background: rgba(7, 19, 36, 0.85);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--accent-gold);
+    }
+
+    @keyframes pulsePop {
+      0% { transform: scale(1.18); opacity: 0.95; }
+      100% { transform: scale(0.95); opacity: 1; }
+    }
+
+    .flash-overlay {
+      position: absolute;
+      inset: 0;
+      background: #ffffff;
+      opacity: 0;
+      pointer-events: none;
+      z-index: 15;
+      transition: opacity 0.35s ease-out;
+    }
+
+    /* Strip Progress Thumbnails */
+    .strip-progress {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      padding: 10px;
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: var(--radius-md);
+    }
+
+    .thumb-slot {
+      width: 96px;
+      height: 72px;
+      border-radius: 8px;
+      border: 2px dashed rgba(125, 211, 252, 0.45);
+      background: rgba(0, 0, 0, 0.35);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      overflow: hidden;
+      position: relative;
+    }
+
+    .thumb-slot img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .thumb-slot.filled {
+      border-style: solid;
+      border-color: var(--accent-emerald);
+    }
+
+    /* Finished Keepsake Area */
+    .result-area {
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .keepsake-preview-wrap {
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      background: rgba(4, 11, 22, 0.65);
+      padding: 16px;
+      border-radius: var(--radius-md);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+    }
+
+    #finalPreviewImg {
+      max-width: 100%;
+      max-height: 64vh;
+      width: auto;
+      height: auto;
+      border-radius: 10px;
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.65);
+    }
+
+    .result-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      width: 100%;
+    }
+
+    /* Alert / Permission / Environment Banner */
+    .alert-box {
+      display: none;
+      padding: 14px 16px;
+      border-radius: var(--radius-md);
+      font-size: 0.9rem;
+      line-height: 1.5;
+      border-left: 4px solid var(--accent-gold);
+      background: rgba(245, 158, 11, 0.14);
+      color: #fef3c7;
+    }
+
+    .alert-box.error {
+      border-left-color: var(--accent-crimson);
+      background: rgba(244, 63, 94, 0.16);
+      color: #ffe4e6;
+    }
+
+    .alert-box strong {
+      display: block;
+      margin-bottom: 4px;
+      font-size: 0.96rem;
+    }
+
+    .alert-box ul {
+      margin: 6px 0 0 18px;
+    }
+
+    .stage-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .hidden-input {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="bg-snow" aria-hidden="true"></div>
+
+  <!-- Twinkling Christmas String Lights Garland -->
+  <div class="garland-bar" aria-hidden="true">
+    <svg viewBox="0 0 1440 34" preserveAspectRatio="none">
+      <path d="M0,4 Q180,24 360,4 T720,4 T1080,4 T1440,4" fill="none" stroke="rgba(255,255,255,0.32)" stroke-width="2"/>
+      <g class="bulb-glow-1">
+        <circle cx="90" cy="14" r="5" fill="#fbbf24"/>
+        <circle cx="270" cy="14" r="5" fill="#38bdf8"/>
+        <circle cx="450" cy="14" r="5" fill="#f43f5e"/>
+        <circle cx="630" cy="14" r="5" fill="#34d399"/>
+        <circle cx="810" cy="14" r="5" fill="#fbbf24"/>
+        <circle cx="990" cy="14" r="5" fill="#38bdf8"/>
+        <circle cx="1170" cy="14" r="5" fill="#f43f5e"/>
+        <circle cx="1350" cy="14" r="5" fill="#34d399"/>
+      </g>
+      <g class="bulb-glow-2">
+        <circle cx="180" cy="16" r="5" fill="#f43f5e"/>
+        <circle cx="540" cy="16" r="5" fill="#fbbf24"/>
+        <circle cx="900" cy="16" r="5" fill="#34d399"/>
+        <circle cx="1260" cy="16" r="5" fill="#38bdf8"/>
+      </g>
+      <g class="bulb-glow-3">
+        <circle cx="360" cy="8" r="4.5" fill="#ffffff"/>
+        <circle cx="720" cy="8" r="4.5" fill="#fde047"/>
+        <circle cx="1080" cy="8" r="4.5" fill="#ffffff"/>
+      </g>
+    </svg>
+  </div>
+
+  <header>
+    <div class="brand">
+      <div class="brand-badge" aria-hidden="true">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 2v20M2 12h20M4.93 4.93l14.14 14.14M19.07 4.93 4.93 19.07"/>
+          <circle cx="12" cy="12" r="3" fill="#fbbf24" stroke="#ffffff"/>
+        </svg>
+      </div>
+      <div class="brand-text">
+        <h1>I&amp;A Snow Studio</h1>
+        <p>&#10052; Innovation &amp; Advancement &bull; Winter Wonderland Christmas Celebration 2026 &#10052;</p>
+      </div>
+    </div>
+
+    <div class="privacy-pill" title="100% offline processing — no photos ever leave this Chromebook">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+      </svg>
+      On-Device Only &bull; Offline Ready
+    </div>
+  </header>
+
+  <main>
+    <!-- LEFT SIDEBAR: BOOTH CONTROLS -->
+    <aside class="card" aria-label="Photo Booth Controls">
+      <!-- 1. Layout Mode -->
+      <div class="control-group">
+        <div class="section-title">1. Choose Keepsake Layout</div>
+        <div class="mode-grid">
+          <button type="button" class="mode-btn active" id="modeSingleBtn" data-mode="single">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="4" y="3" width="16" height="18" rx="2"/>
+              <circle cx="12" cy="10" r="3"/>
+              <path d="M7 18c1.5-2.5 8.5-2.5 10 0"/>
+            </svg>
+            <strong>Single Portrait</strong>
+            <span>1 Classic Photo</span>
+          </button>
+
+          <button type="button" class="mode-btn" id="modeStripBtn" data-mode="strip">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="7" y="2" width="10" height="20" rx="2"/>
+              <line x1="7" y1="8.6" x2="17" y2="8.6"/>
+              <line x1="7" y1="15.3" x2="17" y2="15.3"/>
+            </svg>
+            <strong>3-Photo Strip</strong>
+            <span>5s Countdown Each</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- 2. Five Frame Color Palettes -->
+      <div class="control-group">
+        <div class="section-title">2. Winter Wonderland Frame Theme</div>
+        <div class="theme-list" id="themeList">
+          <button type="button" class="theme-btn active" data-theme="icy">
+            <span>Icy Blue &amp; Silver</span>
+            <span class="swatch-pair">
+              <span class="swatch-dot" style="background:#0c2d57"></span>
+              <span class="swatch-dot" style="background:#bae6fd"></span>
+            </span>
+          </button>
+
+          <button type="button" class="theme-btn" data-theme="evergreen">
+            <span>Evergreen &amp; Gold</span>
+            <span class="swatch-pair">
+              <span class="swatch-dot" style="background:#0d3b2e"></span>
+              <span class="swatch-dot" style="background:#f59e0b"></span>
+            </span>
+          </button>
+
+          <button type="button" class="theme-btn" data-theme="midnight">
+            <span>Midnight Snowfall</span>
+            <span class="swatch-pair">
+              <span class="swatch-dot" style="background:#090d24"></span>
+              <span class="swatch-dot" style="background:#93c5fd"></span>
+            </span>
+          </button>
+
+          <button type="button" class="theme-btn" data-theme="candycane">
+            <span>Candy Cane Christmas</span>
+            <span class="swatch-pair">
+              <span class="swatch-dot" style="background:#881337"></span>
+              <span class="swatch-dot" style="background:#fff1f2"></span>
+            </span>
+          </button>
+
+          <button type="button" class="theme-btn" data-theme="merry">
+            <span>Merry &amp; Bright</span>
+            <span class="swatch-pair">
+              <span class="swatch-dot" style="background:#14532d"></span>
+              <span class="swatch-dot" style="background:#dc2626"></span>
+            </span>
+          </button>
+        </div>
+      </div>
+
+      <!-- 3. Chromebook Camera Selection & Mirror -->
+      <div class="control-group">
+        <div class="section-title">3. Camera Settings</div>
+        <label for="cameraSelect" style="display:block;font-size:0.82rem;color:var(--text-muted);margin-bottom:6px;">
+          Active Webcam
+        </label>
+        <select id="cameraSelect" class="cam-select" disabled>
+          <option value="">Click "Enable Camera" to detect webcam</option>
+        </select>
+
+        <label class="toggle-row" style="margin-top:10px;" for="mirrorToggle">
+          <span>Mirror Live Selfie Preview</span>
+          <input type="checkbox" id="mirrorToggle" checked />
+        </label>
+      </div>
+
+      <!-- 4. Upload Fallback Always Accessible -->
+      <div class="control-group">
+        <div class="section-title">4. Chromebook Camera App Import</div>
+        <button type="button" class="btn btn-secondary btn-full" id="sidebarUploadBtn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+            <polyline points="17 8 12 3 7 8"/>
+            <line x1="12" y1="3" x2="12" y2="15"/>
+          </svg>
+          Choose Photos
+        </button>
+        <p style="font-size:0.78rem;color:var(--text-muted);margin-top:7px;">
+          Select 1 photo (Single Portrait) or up to 3 photos (3-Photo Strip) from your Chromebook Files.
+        </p>
+      </div>
+    </aside>
+
+    <!-- RIGHT STAGE: LIVE BOOTH OR FINISHED KEEPSAKE -->
+    <section class="card stage-card" aria-label="Photo Booth Stage">
+      <!-- Diagnostic / Permission / Embedded Preview Alert -->
+      <div id="statusAlert" class="alert-box" role="alert"></div>
+
+      <!-- LIVE CAMERA VIEW -->
+      <div id="liveStage">
+        <div class="viewport-box" id="viewportBox">
+          <video id="liveVideo" class="mirrored" autoplay playsinline muted></video>
+
+          <!-- Idle / Enable Camera Prompt -->
+          <div class="idle-screen" id="idleScreen">
+            <!-- Subtle Illustrated Winter Scene inside the Welcome Stage -->
+            <svg class="idle-screen-decor" viewBox="0 0 800 450" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+              <circle cx="670" cy="85" r="38" fill="#fde68a" opacity="0.55"/>
+              <circle cx="670" cy="85" r="68" fill="#fde68a" opacity="0.16"/>
+              <polygon points="0,450 130,270 280,450" fill="#1e3a5f"/>
+              <polygon points="180,450 380,235 580,450" fill="#172e4d"/>
+              <polygon points="490,450 675,265 800,450" fill="#1e3a5f"/>
+              <path d="M0,395 Q240,365 460,400 T800,385 L800,450 L0,450 Z" fill="#bae6fd" opacity="0.35"/>
+              <!-- Left & Right Evergreen Silhouettes -->
+              <polygon points="55,415 85,320 115,415" fill="#0b253c"/>
+              <polygon points="50,380 85,295 120,380" fill="#0f3252"/>
+              <polygon points="705,415 738,315 771,415" fill="#0b253c"/>
+              <polygon points="700,378 738,290 776,378" fill="#0f3252"/>
+            </svg>
+
+            <div class="idle-content">
+              <span class="festive-eyebrow">&#10024; Season&rsquo;s Greetings &bull; Photo Keepsake Booth &#10024;</span>
+              <div class="idle-icon">
+                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+                  <circle cx="12" cy="13" r="4"/>
+                </svg>
+              </div>
+              <h2>Step Into Our Winter Wonderland</h2>
+              <p>
+                Click <strong>Enable Camera</strong> to capture a festive portrait or 3-photo strip, or select
+                <strong>Choose Photos</strong> to frame pictures already saved on your Chromebook.
+              </p>
+              <div class="idle-actions">
+                <button type="button" class="btn btn-primary" id="enableCameraBtn">
+                  <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                    <path d="M23 7l-7 5 7 5V7z"/>
+                    <rect x="1" y="5" width="15" height="14" rx="2" ry="2"/>
+                  </svg>
+                  Enable Camera
+                </button>
+                <button type="button" class="btn btn-secondary" id="idleUploadBtn">
+                  Choose Photos
+                </button>
+              </div>
+              <div class="idle-quote-chip">
+                &ldquo;May the magic of this season fill our hearts with hope, and light the way to a beautiful year ahead.&rdquo;
+              </div>
+            </div>
+          </div>
+
+          <!-- 5-Second Countdown Overlay -->
+          <div class="countdown-overlay" id="countdownOverlay">
+            <div class="countdown-number" id="countdownNumber">5</div>
+            <div class="countdown-label" id="countdownLabel">Get Ready!</div>
+          </div>
+
+          <!-- Camera Shutter Flash -->
+          <div class="flash-overlay" id="flashOverlay"></div>
+        </div>
+
+        <!-- 3-Photo Strip Live Progress Slots -->
+        <div class="strip-progress" id="stripProgress">
+          <div class="thumb-slot" id="slot0">Photo 1</div>
+          <div class="thumb-slot" id="slot1">Photo 2</div>
+          <div class="thumb-slot" id="slot2">Photo 3</div>
+        </div>
+
+        <!-- Bottom Capture Controls -->
+        <div class="stage-toolbar" style="margin-top:14px;">
+          <div style="font-size:0.88rem;color:var(--text-muted);" id="stageHint">
+            Mode: <strong style="color:#fff;" id="currentModeText">Single Portrait</strong> (5-second countdown)
+          </div>
+
+          <div style="display:flex;flex-wrap:wrap;gap:10px;">
+            <button type="button" class="btn btn-secondary" id="stageUploadBtn">
+              Choose Photos
+            </button>
+            <button type="button" class="btn btn-capture" id="startCaptureBtn" disabled>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <circle cx="12" cy="12" r="9"/>
+                <circle cx="12" cy="12" r="4" fill="currentColor"/>
+              </svg>
+              Start 5s Countdown
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- FINISHED KEEPSAKE RESULT VIEW -->
+      <div class="result-area" id="resultArea">
+        <div class="keepsake-preview-wrap">
+          <img id="finalPreviewImg" alt="Finished I&A Snow Studio Winter Wonderland Keepsake" />
+        </div>
+
+        <p style="font-size:0.86rem;color:var(--text-muted);text-align:center;">
+          Tip: You can switch the <strong>Winter Wonderland Frame Theme</strong> on the left at any time to re-style this keepsake before downloading!
+        </p>
+
+        <div class="result-actions">
+          <button type="button" class="btn btn-success" id="downloadJpgBtn">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+              <polyline points="7 10 12 15 17 10"/>
+              <line x1="12" y1="15" x2="12" y2="3"/>
+            </svg>
+            Download JPG
+          </button>
+
+          <button type="button" class="btn btn-primary" id="sharePhotoBtn" style="display:none;">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <circle cx="18" cy="5" r="3"/>
+              <circle cx="6" cy="12" r="3"/>
+              <circle cx="18" cy="19" r="3"/>
+              <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/>
+              <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/>
+            </svg>
+            Share Photo
+          </button>
+
+          <button type="button" class="btn btn-secondary" id="newSessionBtn">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <polyline points="1 4 1 10 7 10"/>
+              <path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"/>
+            </svg>
+            New Session
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Hidden file input for "Choose Photos" -->
+  <input type="file" id="fileInput" class="hidden-input" accept="image/*" multiple />
+  <!-- Hidden offscreen canvas for high-resolution JPG rendering -->
+  <canvas id="renderCanvas" style="display:none;"></canvas>
+
+  <!-- Illustrated Winter Wonderland Skyline along Page Bottom -->
+  <div class="wonderland-horizon" aria-hidden="true">
+    <svg viewBox="0 0 1440 190" preserveAspectRatio="none">
+      <!-- Distant Snowy Peaks -->
+      <polygon points="0,190 0,115 170,45 360,125 560,35 790,120 1030,30 1260,110 1440,55 1440,190" fill="#13335c"/>
+      <!-- Near Snowy Hills -->
+      <path d="M0,145 Q320,105 680,145 T1440,125 L1440,190 L0,190 Z" fill="#0c2240"/>
+      <path d="M0,165 Q420,138 860,168 T1440,152 L1440,190 L0,190 Z" fill="#1e4976" opacity="0.55"/>
+      <!-- Festive Evergreen Silhouettes -->
+      <g fill="#08182e">
+        <polygon points="45,180 72,102 99,180"/>
+        <polygon points="95,185 118,120 141,185"/>
+        <polygon points="1290,185 1315,115 1340,185"/>
+        <polygon points="1345,180 1375,95 1405,180"/>
+      </g>
+    </svg>
+  </div>
+
+  <script>
+    (function () {
+      "use strict";
+
+      /* ========================================================================
+         1. APPLICATION STATE & FIVE WINTER WONDERLAND COLOR PALETTES
+         ======================================================================== */
+      const THEMES = {
+        icy: {
+          name: "Icy Blue & Silver",
+          skyTop: "#071c3a",
+          skyMid: "#133b6e",
+          skyBottom: "#2a629a",
+          moonColor: "#f8fafc",
+          moonGlow: "rgba(224, 242, 254, 0.45)",
+          mountainFar: "#3b6ea5",
+          mountainNear: "#1e4473",
+          snowCap: "#f0f9ff",
+          treeDark: "#0f2e4d",
+          treeMid: "#1c4b75",
+          treeSnow: "#e0f2fe",
+          groundTop: "#e0f2fe",
+          groundShadow: "#bae6fd",
+          frameOuter: "#cbd5e1",
+          frameInner: "#ffffff",
+          headerTitle: "#ffffff",
+          headerSub: "#bae6fd",
+          quoteColor: "#0f172a",
+          accentLine: "#7dd3fc",
+          bulbColors: ["#38bdf8", "#e0f2fe", "#93c5fd", "#ffffff"]
+        },
+        evergreen: {
+          name: "Evergreen & Gold",
+          skyTop: "#06211a",
+          skyMid: "#0d3b2e",
+          skyBottom: "#175945",
+          moonColor: "#fef3c7",
+          moonGlow: "rgba(251, 191, 36, 0.35)",
+          mountainFar: "#1e5645",
+          mountainNear: "#11382c",
+          snowCap: "#fefce8",
+          treeDark: "#07261c",
+          treeMid: "#0f4232",
+          treeSnow: "#f8fafc",
+          groundTop: "#ecfdf5",
+          groundShadow: "#d1fae5",
+          frameOuter: "#d97706",
+          frameInner: "#fef3c7",
+          headerTitle: "#fef3c7",
+          headerSub: "#fcd34d",
+          quoteColor: "#06211a",
+          accentLine: "#fbbf24",
+          bulbColors: ["#fbbf24", "#fef08a", "#34d399", "#f59e0b"]
+        },
+        midnight: {
+          name: "Midnight Snowfall",
+          skyTop: "#040717",
+          skyMid: "#0b1437",
+          skyBottom: "#172554",
+          moonColor: "#f1f5f9",
+          moonGlow: "rgba(147, 197, 253, 0.38)",
+          mountainFar: "#1e293b",
+          mountainNear: "#0f172a",
+          snowCap: "#e2e8f0",
+          treeDark: "#060c1f",
+          treeMid: "#111c3d",
+          treeSnow: "#cbd5e1",
+          groundTop: "#e2e8f0",
+          groundShadow: "#94a3b8",
+          frameOuter: "#60a5fa",
+          frameInner: "#dbeafe",
+          headerTitle: "#ffffff",
+          headerSub: "#93c5fd",
+          quoteColor: "#090d24",
+          accentLine: "#60a5fa",
+          bulbColors: ["#60a5fa", "#f8fafc", "#a5b4fc", "#38bdf8"]
+        },
+        candycane: {
+          name: "Candy Cane Christmas",
+          skyTop: "#4c0519",
+          skyMid: "#881337",
+          skyBottom: "#be123c",
+          moonColor: "#fff1f2",
+          moonGlow: "rgba(255, 228, 230, 0.4)",
+          mountainFar: "#9f1239",
+          mountainNear: "#6b0f2b",
+          snowCap: "#ffffff",
+          treeDark: "#3b0716",
+          treeMid: "#5c0d24",
+          treeSnow: "#fff1f2",
+          groundTop: "#fff1f2",
+          groundShadow: "#fecdd3",
+          frameOuter: "#e11d48",
+          frameInner: "#ffffff",
+          headerTitle: "#ffffff",
+          headerSub: "#fecdd3",
+          quoteColor: "#4c0519",
+          accentLine: "#fda4af",
+          bulbColors: ["#ffffff", "#fb7185", "#fde047", "#fff1f2"]
+        },
+        merry: {
+          name: "Merry & Bright",
+          skyTop: "#0a2918",
+          skyMid: "#14532d",
+          skyBottom: "#166534",
+          moonColor: "#fef9c3",
+          moonGlow: "rgba(254, 240, 138, 0.4)",
+          mountainFar: "#1e4620",
+          mountainNear: "#0f2e13",
+          snowCap: "#ffffff",
+          treeDark: "#051f0e",
+          treeMid: "#0d3b1e",
+          treeSnow: "#f0fdf4",
+          groundTop: "#fef2f2",
+          groundShadow: "#fecaca",
+          frameOuter: "#dc2626",
+          frameInner: "#facc15",
+          headerTitle: "#ffffff",
+          headerSub: "#fde047",
+          quoteColor: "#14532d",
+          accentLine: "#ef4444",
+          bulbColors: ["#ef4444", "#facc15", "#22c55e", "#38bdf8"]
+        }
+      };
+
+      const state = {
+        mode: "single",        // "single" or "strip"
+        theme: "icy",          // key in THEMES
+        stream: null,          // active MediaStream
+        activeDeviceId: "",
+        isCapturing: false,
+        capturedCanvases: [],  // array of HTMLCanvasElement (raw uncropped/cropped captures)
+        finalJpgDataUrl: "",
+        finalJpgBlob: null
+      };
+
+      /* ========================================================================
+         2. DOM REFERENCES
+         ======================================================================== */
+      const liveVideo = document.getElementById("liveVideo");
+      const idleScreen = document.getElementById("idleScreen");
+      const enableCameraBtn = document.getElementById("enableCameraBtn");
+      const cameraSelect = document.getElementById("cameraSelect");
+      const mirrorToggle = document.getElementById("mirrorToggle");
+      const startCaptureBtn = document.getElementById("startCaptureBtn");
+      const countdownOverlay = document.getElementById("countdownOverlay");
+      const countdownNumber = document.getElementById("countdownNumber");
+      const countdownLabel = document.getElementById("countdownLabel");
+      const flashOverlay = document.getElementById("flashOverlay");
+      const stripProgress = document.getElementById("stripProgress");
+      const statusAlert = document.getElementById("statusAlert");
+      const liveStage = document.getElementById("liveStage");
+      const resultArea = document.getElementById("resultArea");
+      const finalPreviewImg = document.getElementById("finalPreviewImg");
+      const downloadJpgBtn = document.getElementById("downloadJpgBtn");
+      const sharePhotoBtn = document.getElementById("sharePhotoBtn");
+      const newSessionBtn = document.getElementById("newSessionBtn");
+      const fileInput = document.getElementById("fileInput");
+      const renderCanvas = document.getElementById("renderCanvas");
+      const currentModeText = document.getElementById("currentModeText");
+
+      /* ========================================================================
+         3. ENVIRONMENT CHECK & HELPFUL DIAGNOSTIC BANNERS
+         ======================================================================== */
+      function showAlert(title, htmlBody, isError = false) {
+        statusAlert.className = isError ? "alert-box error" : "alert-box";
+        statusAlert.innerHTML = `<strong>${title}</strong><div>${htmlBody}</div>`;
+        statusAlert.style.display = "block";
+      }
+
+      function hideAlert() {
+        statusAlert.style.display = "none";
+      }
+
+      // Detect if running inside an embedded iframe (like Gemini preview) where camera permissions may be restricted
+      function checkEmbeddedFrame() {
+        try {
+          if (window.self !== window.top) {
+            showAlert(
+              "Running Inside an Embedded Preview Window",
+              "Embedded preview frames often block webcam access for security. If <strong>Enable Camera</strong> is blocked here, download this HTML file and open it directly in a full Chrome tab on your Chromebook (<code>Ctrl + O</code> or double-click from the Files app). You can also test <strong>Choose Photos</strong> right now!",
+              false
+            );
+          }
+        } catch (e) {
+          showAlert(
+            "Running Inside an Embedded Preview Window",
+            "Please download this HTML file and open it directly in Chrome as a full page on your Chromebook to test the webcam.",
+            false
+          );
+        }
+      }
+
+      checkEmbeddedFrame();
+
+      /* ========================================================================
+         4. WEBCAM ENABLE, DEVICE SWITCHING & PERMISSION HANDLING
+         ======================================================================== */
+      async function populateCameraList() {
+        if (!navigator.mediaDevices || !navigator.mediaDevices.enumerateDevices) return;
+        try {
+          const devices = await navigator.mediaDevices.enumerateDevices();
+          const videoInputs = devices.filter((d) => d.kind === "videoinput");
+          cameraSelect.innerHTML = "";
+
+          if (videoInputs.length === 0) {
+            const opt = document.createElement("option");
+            opt.textContent = "No webcam detected";
+            cameraSelect.appendChild(opt);
+            cameraSelect.disabled = true;
+            return;
+          }
+
+          videoInputs.forEach((device, idx) => {
+            const opt = document.createElement("option");
+            opt.value = device.deviceId;
+            opt.textContent = device.label || `Chromebook Camera ${idx + 1}`;
+            if (device.deviceId === state.activeDeviceId) {
+              opt.selected = true;
+            }
+            cameraSelect.appendChild(opt);
+          });
+
+          cameraSelect.disabled = false;
+        } catch (err) {
+          console.warn("Could not enumerate cameras:", err);
+        }
+      }
+
+      async function startCamera(requestedDeviceId = "") {
+        hideAlert();
+
+        if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
+          showAlert(
+            "Camera API Unavailable in This Window",
+            "Chrome requires a standard browser tab or secure local file context to access the webcam. Open this downloaded HTML file directly in Chrome as a full page, or use <strong>Choose Photos</strong>.",
+            true
+          );
+          return;
+        }
+
+        // Stop any existing stream cleanly before switching cameras
+        if (state.stream) {
+          state.stream.getTracks().forEach((t) => t.stop());
+          state.stream = null;
+        }
+
+        const constraints = {
+          audio: false,
+          video: requestedDeviceId
+            ? { deviceId: { exact: requestedDeviceId }, width: { ideal: 1280 }, height: { ideal: 960 } }
+            : { facingMode: "user", width: { ideal: 1280 }, height: { ideal: 960 } }
+        };
+
+        try {
+          const stream = await navigator.mediaDevices.getUserMedia(constraints);
+          state.stream = stream;
+
+          const videoTrack = stream.getVideoTracks()[0];
+          if (videoTrack && videoTrack.getSettings) {
+            state.activeDeviceId = videoTrack.getSettings().deviceId || requestedDeviceId;
+          }
+
+          liveVideo.srcObject = stream;
+          await liveVideo.play();
+
+          idleScreen.style.display = "none";
+          liveVideo.style.display = "block";
+          startCaptureBtn.disabled = false;
+
+          await populateCameraList();
+        } catch (err) {
+          console.error("Camera permission/startup error:", err);
+
+          let reasonDetail = "";
+          if (err && (err.name === "NotAllowedError" || err.name === "PermissionDeniedError")) {
+            reasonDetail = `
+              Chrome reported <strong>NotAllowedError: Permission denied</strong>. Please check:
+              <ul>
+                <li><strong>If testing inside an embedded preview:</strong> Download this HTML file and open it directly in Chrome as a full page on your Chromebook.</li>
+                <li><strong>Chrome Site Permissions:</strong> Click the tune/lock icon to the left of Chrome's address bar and set <em>Camera</em> to <strong>Allow</strong>, then click <strong>Enable Camera</strong> again.</li>
+                <li><strong>Chromebook Privacy Switch / Settings:</strong> Open Chromebook <em>Settings &rarr; Privacy and security &rarr; Privacy controls &rarr; Camera access</em> and ensure camera access is turned ON.</li>
+              </ul>
+              <div style="margin-top:8px;">In the meantime, <strong>Choose Photos</strong> remains ready to create keepsakes from saved pictures.</div>
+            `;
+          } else if (err && err.name === "NotFoundError") {
+            reasonDetail = "No built-in or USB webcam was found on this device. You can still use <strong>Choose Photos</strong> to create a Winter Wonderland keepsake.";
+          } else if (err && err.name === "NotReadableError") {
+            reasonDetail = "Your webcam appears to be in use by another app (such as the Chromebook Camera app or Google Meet). Close the other app and click <strong>Enable Camera</strong> again.";
+          } else {
+            reasonDetail = `Could not start the camera (${err.name || "Error"}). Make sure you opened this file directly in Chrome as a full page, or use <strong>Choose Photos</strong>.`;
+          }
+
+          showAlert("Camera Access Needed", reasonDetail, true);
+        }
+      }
+
+      enableCameraBtn.addEventListener("click", () => startCamera());
+
+      cameraSelect.addEventListener("change", (e) => {
+        if (e.target.value) {
+          startCamera(e.target.value);
+        }
+      });
+
+      mirrorToggle.addEventListener("change", () => {
+        liveVideo.classList.toggle("mirrored", mirrorToggle.checked);
+      });
+
+      /* ========================================================================
+         5. MODE & THEME SELECTION
+         ======================================================================== */
+      function setMode(newMode) {
+        if (state.isCapturing) return;
+        state.mode = newMode;
+
+        document.getElementById("modeSingleBtn").classList.toggle("active", newMode === "single");
+        document.getElementById("modeStripBtn").classList.toggle("active", newMode === "strip");
+        currentModeText.textContent = newMode === "single" ? "Single Portrait" : "3-Photo Strip";
+        stripProgress.style.display = newMode === "strip" ? "flex" : "none";
+
+        // If user already has a finished keepsake and switches mode (e.g., after uploading 3 photos), re-render if compatible
+        if (resultArea.style.display === "flex" && state.capturedCanvases.length > 0) {
+          generateFinishedKeepsake();
+        }
+      }
+
+      document.getElementById("modeSingleBtn").addEventListener("click", () => setMode("single"));
+      document.getElementById("modeStripBtn").addEventListener("click", () => setMode("strip"));
+
+      document.getElementById("themeList").addEventListener("click", (e) => {
+        const btn = e.target.closest(".theme-btn");
+        if (!btn) return;
+        state.theme = btn.dataset.theme;
+        document.querySelectorAll(".theme-btn").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+
+        // Live-update finished keepsake if currently viewing the result
+        if (resultArea.style.display === "flex" && state.capturedCanvases.length > 0) {
+          generateFinishedKeepsake();
+        }
+      });
+
+      /* ========================================================================
+         6. FIVE-SECOND COUNTDOWN & CAPTURE SEQUENCE
+         ======================================================================== */
+      function runFiveSecondCountdown(labelText) {
+        return new Promise((resolve) => {
+          let remaining = 5;
+          countdownLabel.textContent = labelText;
+          countdownNumber.textContent = String(remaining);
+          countdownOverlay.style.display = "flex";
+
+          const timer = setInterval(() => {
+            remaining -= 1;
+            if (remaining > 0) {
+              countdownNumber.textContent = String(remaining);
+            } else {
+              clearInterval(timer);
+              countdownOverlay.style.display = "none";
+              resolve();
+            }
+          }, 1000);
+        });
+      }
+
+      function triggerFlash() {
+        flashOverlay.style.opacity = "0.92";
+        setTimeout(() => {
+          flashOverlay.style.opacity = "0";
+        }, 120);
+      }
+
+      function grabVideoFrame() {
+        const vw = liveVideo.videoWidth || 1280;
+        const vh = liveVideo.videoHeight || 960;
+        const snap = document.createElement("canvas");
+        snap.width = vw;
+        snap.height = vh;
+        const sctx = snap.getContext("2d");
+
+        if (mirrorToggle.checked) {
+          sctx.translate(vw, 0);
+          sctx.scale(-1, 1);
+        }
+        sctx.drawImage(liveVideo, 0, 0, vw, vh);
+        return snap;
+      }
+
+      function resetStripSlots() {
+        for (let i = 0; i < 3; i++) {
+          const slot = document.getElementById(`slot${i}`);
+          slot.classList.remove("filled");
+          slot.innerHTML = `Photo ${i + 1}`;
+        }
+      }
+
+      async function startCaptureSession() {
+        if (state.isCapturing || !state.stream) return;
+        state.isCapturing = true;
+        startCaptureBtn.disabled = true;
+        state.capturedCanvases = [];
+        resetStripSlots();
+
+        const totalShots = state.mode === "strip" ? 3 : 1;
+
+        for (let i = 0; i < totalShots; i++) {
+          const label = totalShots === 1
+            ? "Smile for your Portrait!"
+            : `Photo ${i + 1} of 3 — Strike a Pose!`;
+
+          await runFiveSecondCountdown(label);
+          triggerFlash();
+
+          const frameCanvas = grabVideoFrame();
+          state.capturedCanvases.push(frameCanvas);
+
+          if (totalShots === 3) {
+            const slot = document.getElementById(`slot${i}`);
+            slot.classList.add("filled");
+            slot.innerHTML = `<img src="${frameCanvas.toDataURL("image/jpeg", 0.85)}" alt="Shot ${i + 1}" />`;
+
+            // Brief 1-second pause so guest sees their snap before the fresh 5-second countdown begins
+            if (i < totalShots - 1) {
+              await new Promise((r) => setTimeout(r, 950));
+            }
+          }
+        }
+
+        state.isCapturing = false;
+        startCaptureBtn.disabled = false;
+        generateFinishedKeepsake();
+      }
+
+      startCaptureBtn.addEventListener("click", startCaptureSession);
+
+      /* ========================================================================
+         7. "CHOOSE PHOTOS" IMPORT FROM CHROMEBOOK FILES / CAMERA APP
+         ======================================================================== */
+      function openFilePicker() {
+        if (state.isCapturing) return;
+        fileInput.value = "";
+        fileInput.click();
+      }
+
+      document.getElementById("sidebarUploadBtn").addEventListener("click", openFilePicker);
+      document.getElementById("idleUploadBtn").addEventListener("click", openFilePicker);
+      document.getElementById("stageUploadBtn").addEventListener("click", openFilePicker);
+
+      function loadImageFromFile(file) {
+        return new Promise((resolve, reject) => {
+          const reader = new FileReader();
+          reader.onload = () => {
+            const img = new Image();
+            img.onload = () => {
+              const c = document.createElement("canvas");
+              c.width = img.naturalWidth || img.width;
+              c.height = img.naturalHeight || img.height;
+              c.getContext("2d").drawImage(img, 0, 0);
+              resolve(c);
+            };
+            img.onerror = reject;
+            img.src = reader.result;
+          };
+          reader.onerror = reject;
+          reader.readAsDataURL(file);
+        });
+      }
+
+      fileInput.addEventListener("change", async (e) => {
+        const files = Array.from(e.target.files || []).filter((f) => f.type.startsWith("image/"));
+        if (files.length === 0) return;
+
+        hideAlert();
+
+        // Automatically switch to 3-Photo Strip if the guest selected 2 or 3 photos
+        if (files.length >= 2 && state.mode === "single") {
+          setMode("strip");
+        }
+
+        const needed = state.mode === "strip" ? 3 : 1;
+        const selectedFiles = files.slice(0, needed);
+
+        try {
+          const loadedCanvases = [];
+          for (const f of selectedFiles) {
+            loadedCanvases.push(await loadImageFromFile(f));
+          }
+
+          // If user chose 2 photos in strip mode, duplicate the last one so all 3 slots look complete
+          while (state.mode === "strip" && loadedCanvases.length < 3) {
+            loadedCanvases.push(loadedCanvases[loadedCanvases.length - 1]);
+          }
+
+          state.capturedCanvases = loadedCanvases;
+          generateFinishedKeepsake();
+        } catch (err) {
+          showAlert("Could Not Read Selected Image", "Please select standard JPG or PNG photos from your Chromebook.", true);
+        }
+      });
+
+      /* ========================================================================
+         8. ILLUSTRATED WINTER WONDERLAND CANVAS COMPOSITOR (HIGH-RES JPG)
+            - Preserves original photo aspect ratio via center-cover fit (no distortion)
+            - Draws snow-covered evergreens, snowy mountains, soft moonlight,
+              falling snow, and warm Christmas lights
+            - Includes required titles & inspirational quote
+         ======================================================================== */
+      function drawRoundedRect(ctx, x, y, w, h, r) {
+        ctx.beginPath();
+        ctx.moveTo(x + r, y);
+        ctx.arcTo(x + w, y, x + w, y + h, r);
+        ctx.arcTo(x + w, y + h, x, y + h, r);
+        ctx.arcTo(x, y + h, x, y, r);
+        ctx.arcTo(x, y, x + w, y, r);
+        ctx.closePath();
+      }
+
+      // Draw photo cleanly preserving original proportions (cover-crop without stretching)
+      function drawPhotoCover(ctx, sourceCanvas, dx, dy, dw, dh, radius) {
+        ctx.save();
+        drawRoundedRect(ctx, dx, dy, dw, dh, radius);
+        ctx.clip();
+
+        const sw = sourceCanvas.width;
+        const sh = sourceCanvas.height;
+        const sourceRatio = sw / sh;
+        const destRatio = dw / dh;
+
+        let cropW = sw;
+        let cropH = sh;
+        let cropX = 0;
+        let cropY = 0;
+
+        if (sourceRatio > destRatio) {
+          cropW = sh * destRatio;
+          cropX = (sw - cropW) / 2;
+        } else {
+          cropH = sw / destRatio;
+          cropY = (sh - cropH) / 2;
+        }
+
+        ctx.drawImage(sourceCanvas, cropX, cropY, cropW, cropH, dx, dy, dw, dh);
+        ctx.restore();
+      }
+
+      // Illustrated snow-covered evergreen tree
+      function drawSnowyEvergreen(ctx, cx, baseY, height, width, theme) {
+        const tiers = 4;
+        for (let t = 0; t < tiers; t++) {
+          const progress = t / tiers;
+          const tierTopY = baseY - height + progress * (height * 0.58);
+          const tierBotY = baseY - height * (0.62 - progress * 0.21);
+          const halfW = (width * 0.5) * (0.42 + progress * 0.62);
+
+          // Main pine foliage
+          ctx.fillStyle = t % 2 === 0 ? theme.treeDark : theme.treeMid;
+          ctx.beginPath();
+          ctx.moveTo(cx, tierTopY);
+          ctx.lineTo(cx - halfW, tierBotY);
+          ctx.lineTo(cx + halfW, tierBotY);
+          ctx.closePath();
+          ctx.fill();
+
+          // Soft snow cap draped on upper branches
+          ctx.fillStyle = theme.treeSnow;
+          ctx.beginPath();
+          ctx.moveTo(cx, tierTopY);
+          ctx.lineTo(cx - halfW * 0.56, tierTopY + (tierBotY - tierTopY) * 0.52);
+          ctx.quadraticCurveTo(cx, tierTopY + (tierBotY - tierTopY) * 0.36, cx + halfW * 0.56, tierTopY + (tierBotY - tierTopY) * 0.52);
+          ctx.closePath();
+          ctx.fill();
+        }
+      }
+
+      // Warm glowing Christmas lights string along the top
+      function drawChristmasLights(ctx, width, yBase, theme) {
+        ctx.save();
+        ctx.strokeStyle = "rgba(255,255,255,0.45)";
+        ctx.lineWidth = 3;
+        ctx.beginPath();
+        const segments = 6;
+        const segW = width / segments;
+        ctx.moveTo(0, yBase);
+        for (let i = 0; i < segments; i++) {
+          const x1 = i * segW;
+          const x2 = (i + 1) * segW;
+          ctx.quadraticCurveTo((x1 + x2) / 2, yBase + 36, x2, yBase);
+        }
+        ctx.stroke();
+
+        const bulbCount = 26;
+        for (let i = 1; i < bulbCount; i++) {
+          const bx = (width / bulbCount) * i;
+          const localT = ((bx % segW) / segW);
+          const sag = 4 * localT * (1 - localT) * 36;
+          const by = yBase + sag + 10;
+          const color = theme.bulbColors[i % theme.bulbColors.length];
+
+          // Socket
+          ctx.fillStyle = "#1e293b";
+          ctx.fillRect(bx - 4, by - 9, 8, 6);
+
+          // Warm glow halo
+          const glow = ctx.createRadialGradient(bx, by, 1, bx, by, 22);
+          glow.addColorStop(0, color);
+          glow.addColorStop(1, "rgba(255,255,255,0)");
+          ctx.fillStyle = glow;
+          ctx.beginPath();
+          ctx.arc(bx, by, 22, 0, Math.PI * 2);
+          ctx.fill();
+
+          // Bulb glass
+          ctx.fillStyle = color;
+          ctx.beginPath();
+          ctx.ellipse(bx, by, 6, 9, 0, 0, Math.PI * 2);
+          ctx.fill();
+        }
+        ctx.restore();
+      }
+
+      // Deterministic pseudo-random helper so snowflakes render crisply and consistently
+      function seededRand(seed) {
+        const x = Math.sin(seed * 12.9898) * 43758.5453;
+        return x - Math.floor(x);
+      }
+
+      function generateFinishedKeepsake() {
+        const theme = THEMES[state.theme] || THEMES.icy;
+        const isStrip = state.mode === "strip";
+
+        // High-resolution print-quality dimensions
+        const W = isStrip ? 1050 : 1400;
+        const H = isStrip ? 2250 : 1650;
+
+        renderCanvas.width = W;
+        renderCanvas.height = H;
+        const ctx = renderCanvas.getContext("2d");
+
+        // 1. Winter Sky Gradient
+        const skyGrad = ctx.createLinearGradient(0, 0, 0, H * 0.78);
+        skyGrad.addColorStop(0, theme.skyTop);
+        skyGrad.addColorStop(0.55, theme.skyMid);
+        skyGrad.addColorStop(1, theme.skyBottom);
+        ctx.fillStyle = skyGrad;
+        ctx.fillRect(0, 0, W, H);
+
+        // 2. Soft Moonlight & Halo
+        const moonX = W * 0.83;
+        const moonY = H * 0.14;
+        const moonRadius = isStrip ? 68 : 82;
+        const halo = ctx.createRadialGradient(moonX, moonY, moonRadius * 0.4, moonX, moonY, moonRadius * 3.4);
+        halo.addColorStop(0, theme.moonGlow);
+        halo.addColorStop(1, "rgba(255,255,255,0)");
+        ctx.fillStyle = halo;
+        ctx.beginPath();
+        ctx.arc(moonX, moonY, moonRadius * 3.4, 0, Math.PI * 2);
+        ctx.fill();
+
+        ctx.fillStyle = theme.moonColor;
+        ctx.beginPath();
+        ctx.arc(moonX, moonY, moonRadius, 0, Math.PI * 2);
+        ctx.fill();
+
+        // 3. Distant & Near Snowy Mountain Peaks
+        const horizonY = H * 0.76;
+        // Far ridge
+        ctx.fillStyle = theme.mountainFar;
+        ctx.beginPath();
+        ctx.moveTo(0, horizonY);
+        ctx.lineTo(0, horizonY - 210);
+        ctx.lineTo(W * 0.22, horizonY - 340);
+        ctx.lineTo(W * 0.48, horizonY - 190);
+        ctx.lineTo(W * 0.74, horizonY - 370);
+        ctx.lineTo(W, horizonY - 230);
+        ctx.lineTo(W, horizonY);
+        ctx.closePath();
+        ctx.fill();
+
+        // Near ridge with snow caps
+        ctx.fillStyle = theme.mountainNear;
+        ctx.beginPath();
+        ctx.moveTo(0, horizonY);
+        ctx.lineTo(0, horizonY - 140);
+        ctx.lineTo(W * 0.16, horizonY - 260);
+        ctx.lineTo(W * 0.36, horizonY - 130);
+        ctx.lineTo(W * 0.62, horizonY - 280);
+        ctx.lineTo(W * 0.86, horizonY - 150);
+        ctx.lineTo(W, horizonY - 240);
+        ctx.lineTo(W, horizonY);
+        ctx.closePath();
+        ctx.fill();
+
+        // Mountain peak snow highlights
+        ctx.fillStyle = theme.snowCap;
+        const peaks = [
+          { px: W * 0.16, py: horizonY - 260, span: 75 },
+          { px: W * 0.62, py: horizonY - 280, span: 90 }
+        ];
+        peaks.forEach((p) => {
+          ctx.beginPath();
+          ctx.moveTo(p.px, p.py);
+          ctx.lineTo(p.px - p.span, p.py + 72);
+          ctx.lineTo(p.px - p.span * 0.3, p.py + 52);
+          ctx.lineTo(p.px, p.py + 76);
+          ctx.lineTo(p.px + p.span * 0.35, p.py + 50);
+          ctx.lineTo(p.px + p.span, p.py + 72);
+          ctx.closePath();
+          ctx.fill();
+        });
+
+        // 4. Rolling Snowy Landscape Ground & Quote Banner Base
+        const groundStartY = H * 0.73;
+        ctx.fillStyle = theme.groundShadow;
+        ctx.beginPath();
+        ctx.moveTo(0, groundStartY + 18);
+        ctx.quadraticCurveTo(W * 0.32, groundStartY - 26, W * 0.68, groundStartY + 22);
+        ctx.quadraticCurveTo(W * 0.86, groundStartY + 42, W, groundStartY + 8);
+        ctx.lineTo(W, H);
+        ctx.lineTo(0, H);
+        ctx.closePath();
+        ctx.fill();
+
+        ctx.fillStyle = theme.groundTop;
+        ctx.beginPath();
+        ctx.moveTo(0, groundStartY + 42);
+        ctx.quadraticCurveTo(W * 0.45, groundStartY + 82, W, groundStartY + 34);
+        ctx.lineTo(W, H);
+        ctx.lineTo(0, H);
+        ctx.closePath();
+        ctx.fill();
+
+        // 5. Snow-Covered Evergreens Framing Left & Right Edges
+        const leftTrees = [
+          { x: W * 0.06, y: groundStartY + 55, h: 250, w: 135 },
+          { x: W * 0.13, y: groundStartY + 75, h: 195, w: 105 },
+          { x: W * 0.02, y: groundStartY + 95, h: 170, w: 95 }
+        ];
+        const rightTrees = [
+          { x: W * 0.94, y: groundStartY + 55, h: 260, w: 140 },
+          { x: W * 0.87, y: groundStartY + 78, h: 190, w: 102 },
+          { x: W * 0.98, y: groundStartY + 95, h: 165, w: 92 }
+        ];
+        [...leftTrees, ...rightTrees].forEach((t) => {
+          drawSnowyEvergreen(ctx, t.x, t.y, t.h, t.w, theme);
+        });
+
+        // 6. Warm Christmas Lights Along Top Edge
+        drawChristmasLights(ctx, W, 14, theme);
+
+        // 7. Header Typography: Innovation & Advancement | Winter Wonderland | Christmas Celebration 2026
+        ctx.textAlign = "center";
+        ctx.fillStyle = theme.headerSub;
+        ctx.font = `700 ${isStrip ? 28 : 30}px system-ui, -apple-system, "Segoe UI", sans-serif`;
+        ctx.fillText("INNOVATION & ADVANCEMENT", W / 2, isStrip ? 105 : 102);
+
+        ctx.fillStyle = theme.headerTitle;
+        ctx.font = `800 ${isStrip ? 56 : 64}px Georgia, "Times New Roman", serif`;
+        ctx.fillText("Winter Wonderland", W / 2, isStrip ? 168 : 170);
+
+        ctx.fillStyle = theme.headerSub;
+        ctx.font = `600 ${isStrip ? 28 : 30}px system-ui, -apple-system, "Segoe UI", sans-serif`;
+        ctx.fillText("Christmas Celebration 2026", W / 2, isStrip ? 212 : 214);
+
+        // 8. Photo Frame(s) — Preserving Original Photo Aspect Ratio & Clarity
+        if (!isStrip) {
+          // Single Portrait Frame
+          const frameW = 1040;
+          const frameH = 780;
+          const frameX = (W - frameW) / 2;
+          const frameY = 250;
+
+          // Outer decorative mat & shadow
+          ctx.save();
+          ctx.shadowColor = "rgba(0, 0, 0, 0.45)";
+          ctx.shadowBlur = 28;
+          ctx.shadowOffsetY = 12;
+          ctx.fillStyle = theme.frameOuter;
+          drawRoundedRect(ctx, frameX - 18, frameY - 18, frameW + 36, frameH + 36, 26);
+          ctx.fill();
+          ctx.restore();
+
+          ctx.fillStyle = theme.frameInner;
+          drawRoundedRect(ctx, frameX - 8, frameY - 8, frameW + 16, frameH + 16, 20);
+          ctx.fill();
+
+          if (state.capturedCanvases[0]) {
+            drawPhotoCover(ctx, state.capturedCanvases[0], frameX, frameY, frameW, frameH, 14);
+          }
+        } else {
+          // 3-Photo Strip Frame
+          const stripOuterW = 730;
+          const stripOuterX = (W - stripOuterW) / 2;
+          const stripTopY = 248;
+          const photoW = 666;
+          const photoH = 480;
+          const gap = 28;
+          const pad = 32;
+          const stripOuterH = pad * 2 + photoH * 3 + gap * 2;
+
+          ctx.save();
+          ctx.shadowColor = "rgba(0, 0, 0, 0.48)";
+          ctx.shadowBlur = 30;
+          ctx.shadowOffsetY = 12;
+          ctx.fillStyle = theme.frameOuter;
+          drawRoundedRect(ctx, stripOuterX - 12, stripTopY - 12, stripOuterW + 24, stripOuterH + 24, 28);
+          ctx.fill();
+          ctx.restore();
+
+          ctx.fillStyle = theme.frameInner;
+          drawRoundedRect(ctx, stripOuterX, stripTopY, stripOuterW, stripOuterH, 22);
+          ctx.fill();
+
+          for (let i = 0; i < 3; i++) {
+            const px = stripOuterX + pad;
+            const py = stripTopY + pad + i * (photoH + gap);
+            const source = state.capturedCanvases[i] || state.capturedCanvases[0];
+            if (source) {
+              drawPhotoCover(ctx, source, px, py, photoW, photoH, 12);
+            }
+          }
+        }
+
+        // 9. Gentle Falling Snow Overlay Across the Landscape (subtle around edges so faces stay crystal-clear)
+        const flakeCount = isStrip ? 140 : 120;
+        for (let i = 0; i < flakeCount; i++) {
+          const fx = seededRand(i + 11) * W;
+          const fy = seededRand(i + 97) * H;
+          const r = 2 + seededRand(i + 211) * 4.5;
+
+          // Keep center photo area completely unobstructed
+          const inCenterX = fx > W * 0.2 && fx < W * 0.8;
+          const inCenterY = fy > 250 && fy < (isStrip ? 1820 : 1040);
+          if (inCenterX && inCenterY) continue;
+
+          ctx.fillStyle = `rgba(255, 255, 255, ${0.45 + seededRand(i + 307) * 0.45})`;
+          ctx.beginPath();
+          ctx.arc(fx, fy, r, 0, Math.PI * 2);
+          ctx.fill();
+        }
+
+        // 10. Bottom Inspirational Quote in Elegant, Readable Lettering
+        const quoteCardW = W - (isStrip ? 130 : 220);
+        const quoteCardH = isStrip ? 195 : 185;
+        const quoteCardX = (W - quoteCardW) / 2;
+        const quoteCardY = H - quoteCardH - (isStrip ? 56 : 54);
+
+        ctx.save();
+        ctx.fillStyle = "rgba(255, 255, 255, 0.86)";
+        drawRoundedRect(ctx, quoteCardX, quoteCardY, quoteCardW, quoteCardH, 22);
+        ctx.fill();
+        ctx.strokeStyle = theme.accentLine;
+        ctx.lineWidth = 3;
+        ctx.stroke();
+        ctx.restore();
+
+        ctx.fillStyle = theme.quoteColor;
+        ctx.textAlign = "center";
+        ctx.font = `italic ${isStrip ? 27 : 31}px Georgia, "Times New Roman", serif`;
+
+        const line1 = "“May the magic of this season fill our hearts with hope,";
+        const line2 = "and light the way to a beautiful year ahead.”";
+        ctx.fillText(line1, W / 2, quoteCardY + (isStrip ? 66 : 64));
+        ctx.fillText(line2, W / 2, quoteCardY + (isStrip ? 108 : 108));
+
+        ctx.font = `700 ${isStrip ? 20 : 21}px system-ui, -apple-system, "Segoe UI", sans-serif`;
+        ctx.globalAlpha = 0.82;
+        ctx.fillText("I&A Snow Studio  •  Innovation & Advancement  •  2026", W / 2, quoteCardY + (isStrip ? 156 : 154));
+        ctx.globalAlpha = 1;
+
+        // 11. Export Final High-Quality JPG & Show Result Screen
+        state.finalJpgDataUrl = renderCanvas.toDataURL("image/jpeg", 0.94);
+        finalPreviewImg.src = state.finalJpgDataUrl;
+
+        renderCanvas.toBlob(
+          (blob) => {
+            state.finalJpgBlob = blob;
+            updateShareButtonVisibility();
+          },
+          "image/jpeg",
+          0.94
+        );
+
+        liveStage.style.display = "none";
+        resultArea.style.display = "flex";
+      }
+
+      /* ========================================================================
+         9. DOWNLOAD JPG, SHARE PHOTO (WHERE SUPPORTED) & NEW SESSION
+         ======================================================================== */
+      downloadJpgBtn.addEventListener("click", () => {
+        if (!state.finalJpgDataUrl) return;
+        const timestamp = new Date().toISOString().slice(0, 19).replace(/[:T]/g, "-");
+        const modeTag = state.mode === "strip" ? "PhotoStrip" : "Portrait";
+        const filename = `IA_Snow_Studio_2026_${modeTag}_${timestamp}.jpg`;
+
+        const link = document.createElement("a");
+        link.href = state.finalJpgDataUrl;
+        link.download = filename;
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+      });
+
+      function updateShareButtonVisibility() {
+        if (!navigator.share || !navigator.canShare || !state.finalJpgBlob) {
+          sharePhotoBtn.style.display = "none";
+          return;
+        }
+        try {
+          const testFile = new File([state.finalJpgBlob], "IA_Snow_Studio_2026.jpg", { type: "image/jpeg" });
+          if (navigator.canShare({ files: [testFile] })) {
+            sharePhotoBtn.style.display = "inline-flex";
+          } else {
+            sharePhotoBtn.style.display = "none";
+          }
+        } catch (e) {
+          sharePhotoBtn.style.display = "none";
+        }
+      }
+
+      sharePhotoBtn.addEventListener("click", async () => {
+        if (!state.finalJpgBlob || !navigator.share) return;
+        try {
+          const file = new File([state.finalJpgBlob], "IA_Snow_Studio_2026.jpg", { type: "image/jpeg" });
+          await navigator.share({
+            title: "I&A Snow Studio — Winter Wonderland 2026",
+            text: "Innovation & Advancement Winter Wonderland Christmas Celebration 2026",
+            files: [file]
+          });
+        } catch (err) {
+          // User canceled share dialog — no error alert needed
+          if (err && err.name !== "AbortError") {
+            showAlert("Share Unavailable", "Use the green <strong>Download JPG</strong> button to save your photo directly to the Chromebook.", false);
+          }
+        }
+      });
+
+      newSessionBtn.addEventListener("click", () => {
+        state.capturedCanvases = [];
+        state.finalJpgDataUrl = "";
+        state.finalJpgBlob = null;
+        resetStripSlots();
+
+        resultArea.style.display = "none";
+        liveStage.style.display = "block";
+      });
+    })();
+  </script>
+</body>
+</html>
